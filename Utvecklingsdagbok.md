@@ -1,4 +1,13 @@
 ## Datum
+2019-04-04
+## What did u do
+Fick kalkylatorn att fungera helt. Förbättrat strukturen. Skapat databasen. Börjat på inloggningsystemet
+## what u problem
+Svårt för javascript och css verkar inte bry sig om att jag ändrar den.
+## What next do
+Dela upp mellan app.rb och databas.rb Ha funktionerna i databas.rb. Döp om de till controller och model. Gör klart inloggningsystemet. (se över js för att spara beräkningar).
+
+## Datum
 2019-03-29
 ## What did u do
 Fick calcen att fungera med David som saboterade (försökte hjälpa).
