@@ -1,3 +1,17 @@
+
+## Datum
+2019-04-11
+## What did u do
+Fick register att fungera samt css länkningen.
+## what u problem
+Css länkade till en helt annan mapp?? galet
+Register skickade två gånger och gav error.
+## What next do
+Log in ska vara perfekt. 
+Skapa posts
+finare CSS
+DATABAS FÖR LIKES
+
 ## Datum
 2019-04-04
 ## What did u do
