@@ -1,3 +1,13 @@
+## Datum
+2019-04-25
+## What did u do
+Sparar historik och visar upp den på personens sida
+## what u problem
+Jobbiga arrayer
+## What next do
+Displaya sakerna genom scriptet
+se till att folk kan interagera med varandras posts
+
 
 ## Datum
 2019-04-11
