@@ -1,4 +1,13 @@
 ## Datum
+2019-04-26
+## What did u do
+Visar upp historiken från denna sessionen
+## what u problem
+Galen js
+## What next do
+Se till att folk bara ser SIN på SIN sida och ALLAS på ALLAS sida
+
+## Datum
 2019-04-25
 ## What did u do
 Sparar historik och visar upp den på personens sida
