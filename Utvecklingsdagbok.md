@@ -1,4 +1,13 @@
 ## Datum
+2019-05-02
+## What did u do
+Försökte dela upp historik till en personlig historik kopplad efter UserId samt en allmänt för alla.
+## what u problem
+Den skickade inte med Id till posts, alltså kunde den inte spara saker längre. Fick bli av med lite felhantering som behöver läggas till igen senare.
+## What next do
+Se till att alla har EGEN och ALLMÄN historik. Lägg till LIKE knapp för helvete. Säkerhet är sista prio.
+
+## Datum
 2019-04-26
 ## What did u do
 Visar upp historiken från denna sessionen
