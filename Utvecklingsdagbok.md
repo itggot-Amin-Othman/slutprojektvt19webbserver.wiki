@@ -1,4 +1,13 @@
 ## Datum
+2019-05-03
+## What did u do
+Sparar allas historik personlig och allmän. Kan like'a. 
+## what u problem
+Massor. kunde inte spara historik flera gånger. Alla likeas tillsammans? (our likes xdd)
+## What next do
+Dela upp displayade likes. Säkerhet.
+
+## Datum
 2019-05-02
 ## What did u do
 Försökte dela upp historik till en personlig historik kopplad efter UserId samt en allmänt för alla.
