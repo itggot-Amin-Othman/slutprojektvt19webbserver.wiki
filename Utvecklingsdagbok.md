@@ -1,4 +1,17 @@
 ## Datum
+2019-05-05
+## What did u do
+Fick basic säkerhet
+Likes visas upp och räknas separat
+Man kan inte like'a flera gånger
+Uppdaterade planeringen
+## what u problem
+Hade hash när jag inte skulle ha det och jag blandade ihop stora och små bokstäver.
+## What next do
+Avvakta respons och sedan uppdatera ER-Diagram samt öka säkerheten
+
+
+## Datum
 2019-05-03
 ## What did u do
 Sparar allas historik personlig och allmän. Kan like'a. 
