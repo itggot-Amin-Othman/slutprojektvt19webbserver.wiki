@@ -1,4 +1,17 @@
 ## Datum
+2019-05-09
+## What did u do
+Authurasation
+Modules
+Rensade Model från Controller-relaterade saker
+## what u problem
+Lite syntax med Modules, no biggie.
+## What next do
+Validering 2 lösenord och kolla om in-data från formulär är tomt,
+Dokumentation efter standarden,
+Uppdatera ER-Diagram
+
+## Datum
 2019-05-05
 ## What did u do
 Fick basic säkerhet
