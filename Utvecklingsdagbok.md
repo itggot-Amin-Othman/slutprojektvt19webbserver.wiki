@@ -1,4 +1,13 @@
 ## Datum
+2019-05-16
+## What did u do
+Validering, dokumentation samt ER-diagram.
+## what u problem
+Trixig dokumentation
+## What next do
+Inget, det borde vara färdigt
+
+## Datum
 2019-05-09
 ## What did u do
 Authurasation
